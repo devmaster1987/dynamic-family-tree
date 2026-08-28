@@ -35,6 +35,8 @@ const treeSearch = document.getElementById("tree-search");
 
 const relationshipFilter = document.getElementById("relationship-filter");
 
+const toggleThemeButton = document.querySelector(".toggle-theme-btn");
+
 // ==========================================
 // DEFAULT PROFILE IMAGE
 // ==========================================
@@ -51,6 +53,7 @@ function toggleTheme() {
     "data-theme",
     theme === "dark" ? "light" : "dark",
   );
+  toggleThemeButton.innerText = theme === "dark" ? "🌙" : "☀️";
 }
 
 // ==========================================
